@@ -1,0 +1,16 @@
+{
+  "name": "cavite",
+  "private": true,
+  "packageManager": "pnpm@10.34.9",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev:api": "pnpm --filter @cavite/api dev",
+    "dev:web": "pnpm --filter @cavite/web dev",
+    "dev:worker": "pnpm --filter @cavite/worker dev",
+    "build": "pnpm -r build",
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm -r test"
+  }
+}
